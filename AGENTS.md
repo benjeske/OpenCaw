@@ -246,7 +246,8 @@ When multiple roles are requested:
 7. Store detailed implementation notes, task-specific instructions, and review results in the matching `../.ai/tasks/<unique_task_name>/TASK.md`
 8. Sync task issues when reading active tasks and remove URLs for closed issues from `.ai/tasks` tracking
 9. Capture lessons: update `../.ai/MEMORY.md` after corrections or durable discoveries
-10. Before final handoff for substantial work, run `clean-context` to compress completed context and refresh high-signal summaries
+10. Follow-up work gets its own linked ticket: anything flagged during a batch (a bug found on the way, a deferred step, a flag to retire in a later release) that is not resolved in that batch gets a new ticket in the project's tracker at once, linked to the ticket it came from, and the hand-over names it. A note in a TASK.md or a report alone is not tracking
+11. Before final handoff for substantial work, run `clean-context` to compress completed context and refresh high-signal summaries
 
 ## Goal flow
 - A goal is an explicitly requested automated multi-task delivery flow, not the generic `## Goal` field in a task file
